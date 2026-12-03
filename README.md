@@ -152,8 +152,8 @@ La arquitectura es _serverless_: la app habla directo con Firestore y solo usa u
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/FeliRow196/Propuesta_CalendarioUDD.git
-cd Propuesta_CalendarioUDD
+git clone https://github.com/FeliRow196/Calendario_UDD_Mi_Semana.git
+cd Calendario_UDD_Mi_Semana
 ```
 
 ### 2. Correr la app
@@ -244,4 +244,4 @@ Para cargar el catálogo de ramos en tu proyecto: `cd server` y luego `GOOGLE_CL
 
 **Felipe Rubilar** ([@FeliRow196](https://github.com/FeliRow196)), creador y desarrollador del proyecto. Estudiante de **Ingeniería Civil en Informática e Innovación Tecnológica**, Universidad del Desarrollo, sede Concepción.
 
-> El proyecto nació como un [prototipo web](https://felirow196.github.io/Mejora_miudd/) durante Semana-i y evolucionó a esta app Android nativa. Es un prototipo académico: el Inicio de _Mi UDD_ es una recreación y el horario es de ejemplo. El siguiente paso es un piloto de 3 semanas con estudiantes de primer año y, después, la integración con el horario real de _Mi UDD_.
+> El proyecto nació como un prototipo web durante Semana-i y evolucionó a esta app Android nativa. Es un prototipo académico: el Inicio de _Mi UDD_ es una recreación y el horario es de ejemplo. El siguiente paso es un piloto de 3 semanas con estudiantes de primer año y, después, la integración con el horario real de _Mi UDD_.
